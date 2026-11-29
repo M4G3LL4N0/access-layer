@@ -556,9 +556,9 @@ export default function Page() {
               </div>
               <p className="sectionCopy" style={{ marginTop: 22, fontSize: 15 }}>
                 On this site: the access flow below,{" "}
-                <a href="/product" style={{ textDecoration: "underline" }}>product notes</a>,{" "}
-                <a href="/how-it-works" style={{ textDecoration: "underline" }}>how it works</a>, and{" "}
-                <a href="/use-cases" style={{ textDecoration: "underline" }}>use cases</a>.
+                <a href="#how" style={{ textDecoration: "underline" }}>product notes</a>,{" "}
+                <a href="#how" style={{ textDecoration: "underline" }}>how it works</a>, and{" "}
+                <a href="#use-cases" style={{ textDecoration: "underline" }}>use cases</a>.
                 No live gate counts. No shared lock codes.
               </p>
             </div>
